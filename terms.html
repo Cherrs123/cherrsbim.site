@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms &amp; Conditions | CHERRS BIM</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;600;700&amp;display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6f5; color: #16232b; font: 1rem/1.65 "IBM Plex Sans", system-ui, sans-serif; }
+    a { color: #245e6d; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #245e6d; outline-offset: 4px; }
+    .wrap { width: min(68rem, calc(100% - 2.5rem)); margin-inline: auto; }
+    header { background: white; border-bottom: 1px solid #d7dcdd; }
+    header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding-block: 1rem; }
+    .brand { color: #16232b; font-weight: 800; text-decoration: none; letter-spacing: .08em; }
+    .brand span { color: #a73520; }
+    header nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+    header nav a { color: #2f4858; font-size: .9rem; text-decoration: none; }
+    header nav a:hover, header nav a[aria-current] { text-decoration: underline; }
+    .hero { padding: clamp(2rem, 6vw, 4rem) 0; background: #202f39; color: white; }
+    .stripe { width: 6rem; height: .25rem; background: linear-gradient(to right, #d9a441 25%, #c1462b 25% 50%, #2e7d8c 50% 75%, #8c2f39 75%); }
+    h1, h2 { font-family: "Big Shoulders Display", "Arial Narrow", system-ui, sans-serif; line-height: 1.1; }
+    h1 { margin: .85rem 0 0; font-size: clamp(2.5rem, 7vw, 4.6rem); }
+    .date { margin: .85rem 0 0; color: #e4ecec; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(11rem, 15rem); gap: 1.5rem; align-items: start; padding-block: 2rem 3rem; }
+    article, aside { background: white; border: 1px solid #d7dcdd; border-radius: 3px; padding: clamp(1rem, 4vw, 2.25rem); }
+    .intro { margin-top: 0; font-size: 1.1rem; }
+    article section { border-top: 1px solid #d7dcdd; margin-top: 1.35rem; padding-top: 1.25rem; scroll-margin-top: 1rem; }
+    h2 { font-size: 1.65rem; margin: 0 0 .55rem; }
+    article section p { margin: 0; overflow-wrap: anywhere; }
+    aside { padding: 1.2rem; }
+    aside ul { margin: .65rem 0 0; padding-left: 1.15rem; }
+    aside li + li { margin-top: .4rem; }
+    footer { border-top: 1px solid #d7dcdd; padding-block: 1rem; }
+    @media (max-width: 46rem) {
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      aside { grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a class="brand" href="index.html#home"
+   style="display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
+  <span aria-hidden="true" style="display: flex; align-items: flex-end; gap: 3px;">
+    <span style="width: 4px; height: 18px; background: #d9a441;"></span>
+    <span style="width: 4px; height: 30px; background: #c1462b;"></span>
+    <span style="width: 4px; height: 23px; background: #2e7d8c;"></span>
+    <span style="width: 4px; height: 14px; background: #8c2f39;"></span>
+  </span>
+
+  <div style="font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif; font-weight: 800; color: #16232b;">
+    <span id="termsWordmark"
+          style="display: block; width: max-content; font-size: 28px; line-height: 0.9; white-space: nowrap; color: inherit;">CHERRS<em style="color: #2e7d8c; font-style: normal;">BIM</em></span>
+    <div style="width: 0;">
+      <small id="termsTagline"
+             style="display: block; width: max-content; font-size: 12px; line-height: 1; white-space: nowrap; transform-origin: left center;">ENGINEERING SOLUTIONS</small>
+    </div>
+  </div>
+</a>
+<script>
+  (() => {
+    const wordmark = document.getElementById('termsWordmark');
+    const tagline = document.getElementById('termsTagline');
+
+    function matchWidths() {
+      tagline.style.transform = 'none';
+      const nameWidth = wordmark.getBoundingClientRect().width;
+      const taglineWidth = tagline.getBoundingClientRect().width;
+
+      if (nameWidth > 0 && taglineWidth > 0) {
+        tagline.style.transform = `scaleX(${nameWidth / taglineWidth})`;
+      }
+    }
+
+    matchWidths();
+    document.fonts.ready.then(matchWidths);
+    window.addEventListener('resize', matchWidths);
+  })();
+</script>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="terms.html" aria-current="page">Terms &amp; Conditions</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+  </div></header>
+  <main>
+    <div class="hero"><div class="wrap">
+      <div class="stripe" aria-hidden="true"></div>
+      <h1>Terms &amp; Conditions</h1>
+      
+    </div></div>
+    <div class="wrap layout">
+      <article>
+        <p class="intro">These terms apply to cherrsbimengineeringsolutions.in, operated by CHERRSBIM Engineering Solutions.</p>
+        <section id="website-and-services"><h2>Website and services</h2><p>Website content is for general information. BIM project scope, fees, timelines, deliverables, and ownership rights are set out in the written agreement for each project.</p></section>
+<section id="acceptable-use"><h2>Acceptable use</h2><p>Use the website lawfully. Do not disrupt it, attempt unauthorised access, or submit unlawful or infringing material. We may restrict access for misuse.</p></section>
+<section id="intellectual-property"><h2>Intellectual property</h2><p>Website materials are owned by or licensed to CHERRS BIM Engineering Solutions. You may reproduce or distribute them only with written permission or as permitted by law.</p></section>
+<section id="disclaimer"><h2>Disclaimer</h2><p>Website content is provided “as is” and should be verified before use in project decisions. To the extent permitted by law, we are not liable for indirect losses arising from use of this website. Your statutory rights and remedies remain available.</p></section>
+<section id="governing-law-and-disputes"><h2>Governing law and disputes</h2><p>Indian law governs these terms. You may raise concerns through our <a href="index.html#contact">Contact page</a> and seek relief from a competent court or consumer forum, as applicable.</p></section>
+<section id="updates-and-privacy"><h2>Updates and privacy</h2><p>Changes to these terms take effect when posted on this page. Our <a href="privacy-policy.html">Privacy Policy</a> explains how we handle personal information.</p></section>
+      </article>
+      <aside>
+        <nav aria-labelledby="page-contents"><h2 id="page-contents">On this page</h2><ul><li><a href="#website-and-services">Website and services</a></li><li><a href="#acceptable-use">Acceptable use</a></li><li><a href="#intellectual-property">Intellectual property</a></li><li><a href="#disclaimer">Disclaimer</a></li><li><a href="#governing-law-and-disputes">Governing law and disputes</a></li><li><a href="#updates-and-privacy">Updates and privacy</a></li></ul></nav>
+      </aside>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="index.html">← Back to homepage</a></div></footer>
+</body>
+</html>

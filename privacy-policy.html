@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | CHERRS BIM</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;600;700&amp;display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6f5; color: #16232b; font: 1rem/1.65 "IBM Plex Sans", system-ui, sans-serif; }
+    a { color: #245e6d; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #245e6d; outline-offset: 4px; }
+    .wrap { width: min(68rem, calc(100% - 2.5rem)); margin-inline: auto; }
+    header { background: white; border-bottom: 1px solid #d7dcdd; }
+    header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding-block: 1rem; }
+   <a href="index.html#home" class="brand">
+  <span class="brand-mark" aria-hidden="true"
+        style="transform: translateY(15%) scaleY(1.08);">
+    <span></span><span></span><span></span><span></span>
+  </span>
+
+  <span class="brand-text" style="position: relative;">
+    CHERRS<em>BIM</em>
+    <small style="position: absolute; top: calc(100% - 8px); left: 0;
+                  margin: 0; font: inherit; font-size: 9px;
+                  line-height: 1; white-space: nowrap;">
+      ENGINEERING SOLUTIONS
+    </small>
+  </span>
+</a>
+    header nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+    header nav a { color: #2f4858; font-size: .9rem; text-decoration: none; }
+    header nav a:hover, header nav a[aria-current] { text-decoration: underline; }
+    .hero { padding: clamp(2rem, 6vw, 4rem) 0; background: #202f39; color: white; }
+    .stripe { width: 6rem; height: .25rem; background: linear-gradient(to right, #d9a441 25%, #c1462b 25% 50%, #2e7d8c 50% 75%, #8c2f39 75%); }
+    h1, h2 { font-family: "Big Shoulders Display", "Arial Narrow", system-ui, sans-serif; line-height: 1.1; }
+    h1 { margin: .85rem 0 0; font-size: clamp(2.5rem, 7vw, 4.6rem); }
+    .date { margin: .85rem 0 0; color: #e4ecec; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(11rem, 15rem); gap: 1.5rem; align-items: start; padding-block: 2rem 3rem; }
+    article, aside { background: white; border: 1px solid #d7dcdd; border-radius: 3px; padding: clamp(1rem, 4vw, 2.25rem); }
+    .intro { margin-top: 0; font-size: 1.1rem; }
+    article section { border-top: 1px solid #d7dcdd; margin-top: 1.35rem; padding-top: 1.25rem; scroll-margin-top: 1rem; }
+    h2 { font-size: 1.65rem; margin: 0 0 .55rem; }
+    article section p { margin: 0; overflow-wrap: anywhere; }
+    aside { padding: 1.2rem; }
+    aside ul { margin: .65rem 0 0; padding-left: 1.15rem; }
+    aside li + li { margin-top: .4rem; }
+    footer { border-top: 1px solid #d7dcdd; padding-block: 1rem; }
+    @media (max-width: 46rem) {
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      aside { grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+  <a class="brand" href="index.html#home"
+   style="display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
+  <span aria-hidden="true"
+        style="display: flex; align-items: flex-end; gap: 3px;">
+    <span style="width: 4px; height: 18px; background: #d9a441;"></span>
+    <span style="width: 4px; height: 30px; background: #c1462b;"></span>
+    <span style="width: 4px; height: 23px; background: #2e7d8c;"></span>
+    <span style="width: 4px; height: 14px; background: #8c2f39;"></span>
+  </span>
+  <span style="display: block; color: #16232b; font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif; font-weight: 800;">
+    <span id="privacyWordmark"
+          style="display: block; width: max-content; font-size: 28px; line-height: 0.9; white-space: nowrap;">CHERRS<em style="color: #2e7d8c; font-style: normal;">BIM</em></span>
+    <span style="display: block; width: 0;">
+      <small id="privacyTagline"
+             style="display: block; width: max-content; font-size: 12px; line-height: 1; white-space: nowrap; transform-origin: left center;">ENGINEERING SOLUTIONS</small>
+    </span>
+  </span>
+</a>
+<script>
+  (() => {
+    const wordmark = document.getElementById('privacyWordmark');
+    const tagline = document.getElementById('privacyTagline');
+
+    function matchWidths() {
+      tagline.style.transform = 'none';
+      const nameWidth = wordmark.getBoundingClientRect().width;
+      const taglineWidth = tagline.getBoundingClientRect().width;
+
+      if (nameWidth > 0 && taglineWidth > 0) {
+        tagline.style.transform = `scaleX(${nameWidth / taglineWidth})`;
+      }
+    }
+
+    matchWidths();
+    document.fonts.ready.then(matchWidths);
+    window.addEventListener('resize', matchWidths);
+  })();
+</script>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="terms.html">Terms &amp; Conditions</a><a href="privacy-policy.html" aria-current="page">Privacy Policy</a></nav>
+  </div></header>
+  <main>
+    <div class="hero"><div class="wrap">
+      <div class="stripe" aria-hidden="true"></div>
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective date: 11.09.2026</p>
+    </div></div>
+    <div class="wrap layout">
+      <article>
+        <p class="intro">CHERRSBIM Engineering Solution handles personal information you share through cherrsbimengineeringsolutions.in or when you contact us about our BIM services.</p>
+        <section id="information-we-collect"><h2>Information we collect</h2><p>We collect the details you choose to provide, such as your name, email address, phone number, company name, and enquiry or project details. Our hosting provider may record basic technical information, such as your IP address and access time, to operate and secure the website.</p></section>
+<section id="how-we-use-and-share-it"><h2>How we use and share it</h2><p>We use this information to respond to enquiries, prepare quotes, deliver services, and meet legal obligations. We may share relevant information with providers who help us operate the website or deliver services, and when disclosure is required by law.</p></section>
+<section id="security-and-retention"><h2>Security and retention</h2><p>We take reasonable steps to protect personal information and keep it only as long as needed for the purposes above or as required by law.</p></section>
+<section id="your-choices-and-grievances"><h2>Your choices and grievances</h2><p>Email <a href="mailto:contact@cherrsbim.in">contact@cherrsbim.in</a> to ask about your information, request access, correction or deletion, withdraw consent where applicable, or raise a privacy complaint. We will handle requests in accordance with applicable Indian law.</p></section>
+<section id="updates"><h2>Updates</h2><p>We will post any changes to this policy on this page and revise the date above.</p></section>
+      </article>
+      <aside>
+        <nav aria-labelledby="page-contents"><h2 id="page-contents">On this page</h2><ul><li><a href="#information-we-collect">Information we collect</a></li><li><a href="#how-we-use-and-share-it">How we use and share it</a></li><li><a href="#security-and-retention">Security and retention</a></li><li><a href="#your-choices-and-grievances">Your choices and grievances</a></li><li><a href="#updates">Updates</a></li></ul></nav>
+      </aside>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="index.html">← Back to homepage</a></div></footer>
+</body>
+</html>

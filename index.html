@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHERRS BIM — MEPF BIM &amp; Engineering Consultancy</title>
+<title>CHERRSBIM — MEPF BIM &amp; Engineering Consultancy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -17,14 +17,37 @@
       <span class="brand-mark" aria-hidden="true" style="transform: translateY(15%) scaleY(1.08);">
         <span></span><span></span><span></span><span></span>
       </span>
-    <span class="brand-text" style="position: relative;">
-  CHERRS<em>BIM</em>
-  <small style="position: absolute; top: calc(100% - 8px); left: 0; margin: 0; font-family: inherit; font-weight: inherit; letter-spacing: inherit; font-size: 9px; line-height: 1; white-space: nowrap;">
-  ENGINEERING SOLUTION
-</small>
+ <span class="brand-text" style="position: relative;">
+  <span id="cherrsWordmark" style="white-space: nowrap;">CHERRS<em>BIM</em></span>
+  <small id="cherrsTagline"
+         style="position: absolute; top: calc(100% - 8px); left: 0;
+                margin: 0; width: max-content; white-space: nowrap;
+                font-family: inherit; font-weight: inherit;
+                letter-spacing: inherit; font-size: 9px; line-height: 1;
+                transform-origin: left center;">ENGINEERING SOLUTIONS</small>
 </span>
-</span>
-    </a>
+</a>
+
+<script>
+  (() => {
+    const wordmark = document.getElementById('cherrsWordmark');
+    const tagline = document.getElementById('cherrsTagline');
+
+    function matchWidths() {
+      tagline.style.transform = 'none';
+      const width = tagline.getBoundingClientRect().width;
+
+      if (width > 0) {
+        const scale = wordmark.getBoundingClientRect().width / width;
+        tagline.style.transform = `scaleX(${scale})`;
+      }
+    }
+
+    matchWidths();
+    document.fonts.ready.then(matchWidths);
+    window.addEventListener('resize', matchWidths);
+  })();
+</script>
     <nav class="main-nav" aria-label="Primary">
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
         <span></span><span></span><span></span>
@@ -47,7 +70,7 @@
       <div class="hero-copy reveal">
         <p class="eyebrow">MEPF BIM &amp; Engineering Consultancy</p>
         <h1>Systems that<br>coordinate<span class="dot">.</span></h1>
-        <p class="hero-lede">CHERRS BIM delivers intelligent Mechanical, Electrical, Plumbing &amp; Fire Protection (MEPF) BIM models — from concept design through construction, commissioning and facility management.</p>
+        <p class="hero-lede">CHERRSBIM delivers intelligent Mechanical, Electrical, Plumbing &amp; Fire Protection (MEPF) BIM models — from concept design through construction, commissioning and facility management.</p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Start a Project</a>
           <a href="#services" class="btn btn-ghost">View Services</a>
@@ -376,7 +399,15 @@
     <button type="button" class="btn btn-primary btn-sm feedback-ok" data-feedback-close>OK</button>
   </div>
 </div>
-
+<nav aria-label="Website policies"
+     style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; padding: 20px;">
+  <a href="terms.html" style="color: inherit; text-decoration: underline;">
+    Terms &amp; Conditions
+  </a>
+  <a href="privacy-policy.html" style="color: inherit; text-decoration: underline;">
+    Privacy Policy
+  </a>
+</nav>
 <footer class="site-footer">
   <div class="footer-inner">
     <span>© <span id="year"></span> CHERRS BIM. All rights reserved.</span>

@@ -143,11 +143,39 @@ document.addEventListener('DOMContentLoaded', () => {
   // One entry per discipline that actually has sample drawings uploaded.
   // Disciplines not listed here fall through to the "not available yet" popup.
   const PDF_LIBRARY = {
-    mechanical: buildPages('assets/drawings/mechanical/page-', 1, 4),
-    plumbing: buildPages('assets/drawings/plumbing/page-', 1, 2),
-    fire: buildPages('assets/drawings/fire-protection/page-', 1, 3),
-    portfolio: buildPages('assets/portfolio-pages/page-', 3, 111),
-  };
+  mechanical: [
+    'assets/HVAC & Mechanical Piping/DUCT ENLARGE PLAN-1.png',
+    'assets/HVAC & Mechanical Piping/DUCT ENLARGE PLAN-2.png',
+    'assets/HVAC & Mechanical Piping/DUCT PLAN-1.png',
+    'assets/HVAC & Mechanical Piping/DUCT PLAN-2.png',
+    'assets/HVAC & Mechanical Piping/DUCT SECTION-1.png',
+    'assets/HVAC & Mechanical Piping/DUCT SECTION-2.png',
+    'assets/HVAC & Mechanical Piping/Screenshot 2026-11-26 155550.png',
+  ],
+  plumbing: [
+    'assets/Plumbing/SANITARY DRAWING.png',
+    'assets/Plumbing/SANITARY SHOP DRAWING-1.png',
+    'assets/Plumbing/WATER SUPPLY SHOP-1.png',
+    'assets/Plumbing/WATER SUPPLY SHOP-2.png',
+  ],
+  coordination: [
+    'assets/MEP clash coordination/1.png',
+    'assets/MEP clash coordination/2.png',
+    'assets/MEP clash coordination/3.png',
+    'assets/MEP clash coordination/AHU CONNECTION.png',
+    'assets/MEP clash coordination/OVERALL MEP.png',
+    'assets/MEP clash coordination/UNDERGROUND PIPING.png',
+  ],
+  shop: [
+    'assets/Shop & Spool Drawing/SPOOL-1.png',
+    'assets/Shop & Spool Drawing/SPOOL-2.png',
+    'assets/Shop & Spool Drawing/SPOOL-3.png',
+    'assets/Shop & Spool Drawing/SPOOL-4.png',
+    'assets/Shop & Spool Drawing/SPOOL-5.png',
+  ],
+  fire: buildPages('assets/drawings/fire-protection/page-', 1, 3),
+  portfolio: buildPages('assets/portfolio-pages/page-', 3, 111),
+};
 
   const modal = document.getElementById('pdfModal');
   const modalBody = document.getElementById('pdfViewerBody');
